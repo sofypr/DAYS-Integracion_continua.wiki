@@ -10,3 +10,4 @@ Reporte HTML generado por JaCoCo y descargado del artefacto "reportes" del run #
 Comparación con el run #4 (rojo): la cobertura de líneas era 0.71 porque concepto() no tenía pruebas. Al agregar ConceptoTest, que verifica cada rama con assertEquals y assertThrows, el pipeline volvió a verde.
 
 La única línea sin cubrir es una guarda defensiva en notaNecesariaTercerCorte que nunca se alcanza con entradas válidas, por eso la cobertura no llega al 100%.
+## Rojo por cobertura (run #4)
